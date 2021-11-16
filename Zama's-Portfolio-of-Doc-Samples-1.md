@@ -18,9 +18,6 @@ This is my documentation
 [zamazoegrace@gmail.com](mailto:zamazoegrace@gmail.com)
 
 
-Where:
-
-
 1|https:https://www.youtube.com/watch?v=8LpvPtR-Erw&list=PLrdT1xcnpzutF_LhIrFfFQ34piXdhSegs&index=21
 
 
