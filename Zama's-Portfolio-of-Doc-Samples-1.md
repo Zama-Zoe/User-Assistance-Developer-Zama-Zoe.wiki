@@ -1,6 +1,8 @@
 # Table of Content
 1.[Technical Documentation In Software](#Technical-Documentation-In-Software-Development)
 
+2.[Technical Writing](#Technical-Writing)
+
 # Technical Documentation In Software Development
 ## Technical Writing
 
