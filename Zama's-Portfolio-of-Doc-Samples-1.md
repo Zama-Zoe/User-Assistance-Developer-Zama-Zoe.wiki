@@ -9,3 +9,6 @@ This is my documentation
 |Col1 text|Col2 text|Col3 text| 
 
 ![Technical Writers Desk](https://github.com/Zama-Zoe/User-Assistance-Developer-Zama-Zoe/blob/main/coffee-cup-desk-pen.jpg)
+
+
+[zamazoegrace@gmail.com](mailto:zamazoegrace@gmail.com)
