@@ -8,7 +8,7 @@ A calculator is application software that performs basic calculations such as ad
 ## How To Perform Addition In A Calculator Application On A Mobile Phone
 1. Tap the application drawer from the home screen
 2. Tap the calculator icon from the list of applications
-3. Type the first set of numbers you want to calculate
+3. Type in the first set of numbers you want to calculate
 4. Type in the + sign
 5. Type in the second set of numbers after the + sign
 6. Press the = sign to verify the total number of your sum. 
