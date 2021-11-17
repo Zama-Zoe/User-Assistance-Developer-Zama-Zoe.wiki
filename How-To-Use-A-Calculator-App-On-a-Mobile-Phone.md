@@ -5,5 +5,5 @@
 A calculator is application software that performs basic calculations such as addition, subtraction, division, and multiplication. Some other types of calculators perform scientific operations such as trigonometric, logarithmic, and exponential functions.
 
 
-## How to sum up numbers
+## How To Perform Addition In A Calculator Application
 Addition , subtraction, Multiplication, and Division
