@@ -3,7 +3,7 @@
 ### This user guide provides a basic introduction to an MS Excel spreadsheet 
 
 ### What is an MS Excel Spreadsheet
-MS Excel is a spreadsheet software application developed by Microsoft which is widely used by millions of people globally. This program is best for data manipulation and analysis, and visualization. Within one excel program, you can sort, filter, format, and produce charts and tables. 
+MS Excel is a spreadsheet software application developed by Microsoft which is widely used by millions of people globally. This program is best for data manipulation, analysis, and visualization. Within one excel program, you can sort, filter, format, and produce charts and tables. 
 
 
 
