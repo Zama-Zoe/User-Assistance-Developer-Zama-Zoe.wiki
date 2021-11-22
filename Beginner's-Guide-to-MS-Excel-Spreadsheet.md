@@ -1,6 +1,6 @@
 
 ## Beginner's Guide to MS Excel Spreadsheet
-### This user guide provides a basic introduction to an MS Excel spreadsheet; designed to help you get started with the application software. 
+### This user guide provides a basic introduction to an MS Excel spreadsheet 
 
 ### Detailed Overview
 
