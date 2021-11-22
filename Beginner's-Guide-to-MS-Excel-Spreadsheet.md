@@ -1,13 +1,6 @@
 
-Wiki Markup - Instructor's Sample Code
-Concept topic:
-
-
-
-## Concept
-
-### Summary
-This user guide provides a basic introduction to an MS Excel spreadsheet design to help you get started with the application software. 
+## Beginner's Guide to MS Excel Spreadsheet
+### This user guide provides a basic introduction to an MS Excel spreadsheet design to help you get started with the application software. 
 
 ### Detailed Overview
 
