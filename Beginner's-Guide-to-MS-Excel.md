@@ -4,7 +4,11 @@
 
 ### What is an MS Excel Spreadsheet
 
-MS Excel spreadsheet is a software program widely used in Microsoft Suite of Applications. 
+MS Excel is a spreadsheet software application developed by Microsoft. 
+
+
+
+
 
 A spreadsheet is an electronic worksheet that organizes information in a grid of columns and rows. The intersection of a column and a row is called a cell.
 
