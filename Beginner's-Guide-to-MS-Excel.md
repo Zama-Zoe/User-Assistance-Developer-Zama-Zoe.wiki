@@ -3,18 +3,14 @@
 ### This user guide provides a basic introduction to an MS Excel spreadsheet 
 
 ### What is an MS Excel Spreadsheet
-
-MS Excel is a spreadsheet software application developed by Microsoft. 
-
+MS Excel is a spreadsheet software application developed by Microsoft which is widely used by millions of people globally. This software tool is best for data manipulation and analysis, and visualization. 
 
 
 
 
 A spreadsheet is an electronic worksheet that organizes information in a grid of columns and rows. The intersection of a column and a row is called a cell.
 
-Microsoft Excel is a spreadsheet program included in the Microsoft Office suite of applications. With Office 365
 
-MS Excel is a commonly used Microsoft Office application. It is a spreadsheet program that is used to save and analyze numerical data.
 
 ### What are the basic features of an MS Excel Spreadsheet
 
