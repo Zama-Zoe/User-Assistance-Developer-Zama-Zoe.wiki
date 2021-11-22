@@ -2,7 +2,10 @@
 ## Beginner's Guide to MS Excel Spreadsheet
 ### This user guide provides a basic introduction to an MS Excel spreadsheet 
 
-### Detailed Overview
+### What is an MS Excel Spreadsheet
+
+### What are the basic features of an MS Excel Spreadsheet
+
 
 _In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
 
