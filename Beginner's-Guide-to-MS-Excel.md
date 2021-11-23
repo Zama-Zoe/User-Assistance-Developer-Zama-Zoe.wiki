@@ -4,7 +4,7 @@
 
 ### What is an MS Excel Spreadsheet
 
-MS Excel spreadsheet is an application software developed by Microsoft for Windows, macOS, Android, and iOS and is widely used by millions of people globally. Excel forms part of the Microsoft Office suite of applications. Excel spreadsheets present tables of values arranged in grid rows and columns that can be manipulated mathematically using both basic and complex arithmetic operations and functions.   Therefore, this software tool is best for data manipulation, analysis, and visualization. Meaning within one excel program, you can sort, filter, format data, and produce charts and tables. This guide will introduce you to essential features to help you get started. 
+MS Excel spreadsheet is an application software developed by Microsoft. The program can work on different multiple platforms such as Windows, macOS, Android, and iOS. It's widely used by millions of people globally. Excel forms part of the Microsoft Office suite of applications. Excel spreadsheets present tables of values arranged in grid rows and columns that can be manipulated mathematically using both basic and complex arithmetic operations and functions. Therefore, this software tool is best for data manipulation, analysis, and visualization. Meaning within one excel program, you can sort, filter, format data, and produce charts and tables. This guide will introduce you to essential features to help you get started. 
 
 ### Understanding Terminology in MS Excel Spreadsheet
 ![](https://github.com/Zama-Zoe/User-Assistance-Developer-Zama-Zoe/blob/main/Wiki%20Example%20on%20MS%20Excel.png)
