@@ -21,44 +21,44 @@ produce charts and table
 ![](https://github.com/Zama-Zoe/User-Assistance-Developer-Zama-Zoe/blob/main/Wiki%20Example%20on%20MS%20Excel.png)
 
 List of Terms Covered
-Term	Quick Explanation
+## Term	Quick Explanation
 Workbook
 
-An Excel file.
+## An Excel file.
 
-Worksheet
+### Worksheet
 
-A worksheet within an Excel file.
+### A worksheet within an Excel file.
 
-Ribbon
+### Ribbon
 
 The menu bar at the top of Excel.
 
-Cell
+### Cell
 
 A rectangular box in a worksheet that contains data.
 
-Name Box
+### Name Box
 
 Shows the cell/table selected; also used to rename cells/tables.
 
-Cell Reference
+### Cell Reference
 
 The cell/table selected.
 
-Formula Bar
+### Formula Bar
 
 Shows the data/formula/phrase in the cell selected.
 
-Formula
+### Formula
 
 A set of instructions for Excel to carry out.
 
-Functions
+### Functions
 
 Formulas built into Excel.
 
-Array/Range
+### Array/Range
 
 A group of cells or tables denoted by a colon between th 1st and last cell.
 * A Cell or (Cells)
