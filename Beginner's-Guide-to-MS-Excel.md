@@ -22,12 +22,6 @@ produce charts and table
 ![](https://github.com/Zama-Zoe/User-Assistance-Developer-Zama-Zoe/blob/main/MS%20Excel%20Basci%20Terminology1.png)
 
 
-![](https://github.com/Zama-Zoe/User-Assistance-Developer-Zama-Zoe/blob/main/MS%20Excel%20Basci%20Terminology.png)
-
-
-
-![](https://github.com/Zama-Zoe/User-Assistance-Developer-Zama-Zoe/blob/main/Wiki%20Example%20on%20MS%20Excel.png)
-
 List of Terms Covered
 ## Term	Quick Explanation
 Workbook
