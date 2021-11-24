@@ -9,7 +9,7 @@ MS Excel spreadsheet is an application software developed by Microsoft. The prog
 This guide will introduce you to essential features to help you get started.
  
 
-### Understanding Terminology in MS Excel Spreadsheet
+###Quick Guide To Terminology in MS Excel Spreadsheet
 ![](https://github.com/Zama-Zoe/User-Assistance-Developer-Zama-Zoe/blob/main/Wiki%20Example%20on%20MS%20Excel.png)
 * Cell
 * Worksheet
