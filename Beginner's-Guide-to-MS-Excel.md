@@ -13,7 +13,7 @@ This guide will introduce you to essential features to help you get started.
 ![](https://github.com/Zama-Zoe/User-Assistance-Developer-Zama-Zoe/blob/main/Wiki%20Example%20on%20MS%20Excel.png)
 * A Cell or (Cells)
 
-Cells are rectangular boxes in a spreadsheet joined through an intersection of columns labeled as alphabets and rows as numbers. Cells can store values in numbers, text as well as in a combination of numbers and text. A cell reference is the name of the cell; for example, in figure 1, a box in row 3 joining with column B is called Cell B3. 
+Cells are rectangular boxes in a spreadsheet joined through an intersection of columns labeled as alphabets and rows as numbers. Cells can store values (data information) in numbers, text as well as in a combination of numbers and text. A cell reference is the name of the cell; for example, in figure 1, a box in row 3 joining with column B is called Cell B3. 
 * Worksheet
 * Workbook
 * Ribbon
