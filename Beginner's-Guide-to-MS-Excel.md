@@ -18,6 +18,10 @@ produce charts and table
  
 
 ### Basic Terminology is MS Excel
+![](https://github.com/Zama-Zoe/User-Assistance-Developer-Zama-Zoe/blob/main/MS%20Excel%20Basci%20Terminology.png)
+
+
+
 ![](https://github.com/Zama-Zoe/User-Assistance-Developer-Zama-Zoe/blob/main/Wiki%20Example%20on%20MS%20Excel.png)
 
 List of Terms Covered
